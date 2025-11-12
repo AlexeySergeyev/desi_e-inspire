@@ -106,7 +106,7 @@ if __name__ == "__main__":
     number_of_images = args.n
 
     logger.info("Loading data...")
-    df_clean = pd.read_parquet("data/dr1_lowZ_clean.parquet")
+    df_clean = pd.read_parquet("data/dr1_lowZ_reduced.parquet")
 
     # Limit to first 10 rows for testing (remove this line to process all)
     end = start + number_of_images
